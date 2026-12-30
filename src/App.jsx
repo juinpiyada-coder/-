@@ -188,7 +188,17 @@ export default function App() {
           </div>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-blue-200/80">
             <p>© {new Date().getFullYear()} {ORG_INFO.nameEn}. All Rights Reserved.</p>
-            <p>{ORG_INFO.addressEn}</p>
+            <p>
+              Developed by{' '}
+              <a
+                href="https://globeforge.co.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-orange-400 hover:text-orange-300 font-semibold underline underline-offset-2"
+              >
+                Globeforge
+              </a>
+            </p>
           </div>
         </footer>
 
